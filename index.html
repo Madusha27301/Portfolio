@@ -1,767 +1,275 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Madusha Deshan — Personal Portfolio</title>
-    
-    <!-- Meta Tags -->
-    <meta name="description" content="Portfolio of Madusha Deshan — Business Analytics Undergraduate at University of Moratuwa specializing in turning data into strategic insights.">
-    <meta name="author" content="Madusha Deshan">
-    
-    <!-- Open Graph -->
-    <meta property="og:title" content="Madusha Deshan — Business Analytics Portfolio">
-    <meta property="og:description" content="Business Analytics undergraduate at University of Moratuwa with experience in dashboard development, data modeling, and trend analysis.">
-    <meta property="og:type" content="website">
-    
-    <!-- Styles -->
-    <link rel="stylesheet" href="style.css">
-    
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Madusha Deshan, business analytics</title>
+<meta name="description" content="Portfolio of Madusha Deshan, business analytics undergraduate at the University of Moratuwa: dashboards, machine learning, published research and leadership.">
+<meta name="author" content="Madusha Deshan">
+<meta property="og:title" content="Madusha Deshan, business analytics">
+<meta property="og:description" content="Dashboards, machine learning and published research from a business analytics undergraduate at the University of Moratuwa.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://madusha27301.github.io/Portfolio/">
+<meta property="og:image" content="https://madusha27301.github.io/Portfolio/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23e4002b'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+{let t=null;try{t=localStorage.getItem('theme')}catch(e){}
+document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+</script>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="mesh-gradient"></div>
+<a class="skip" href="#work">Skip to work</a>
 
-    <!-- Navigation -->
-    <nav class="glass">
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#publications">Publications</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#achievements">Achievements</a></li>
-            <li><a href="#visits">Visits</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="nav-cta" style="display: flex; align-items: center; gap: 16px;">
-            <button id="theme-toggle" class="glass" style="width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; color: var(--text-primary);">
-                <i data-lucide="moon" id="theme-icon"></i>
-            </button>
-            <a href="mailto:madushadeshan27301@gmail.com" class="cta-button" style="padding: 8px 24px; font-size: 0.9rem;">Hire Me</a>
-        </div>
-    </nav>
+<header class="nav">
+  <a class="brand" href="#top">Madusha Deshan</a>
+  <nav id="menu" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#research">Research</a>
+    <a href="#experience">Experience</a>
+    <a href="#awards">Awards</a>
+    <a href="#visits">Visits</a>
+    <a href="#background">Background</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" class="icon" type="button" aria-label="Switch between light and dark">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+  </button>
+  <button id="burger" class="icon" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 8h18M3 16h18" stroke="currentColor" stroke-width="2.5"/></svg>
+  </button>
+</header>
 
-    <!-- Main Content -->
-    <main style="padding-top: 120px;">
-        
-        <section id="hero" class="container">
-            <div class="bento-grid">
-                <!-- Hero Block (Unique) -->
-                <div class="bento-item item-hero glass glow-card" style="grid-column: 1 / -1; min-height: 400px; align-items: center; text-align: center;">
-                    <div class="profile-container">
-                        <img src="profile.jpg" alt="Madusha Deshan" class="profile-img">
-                    </div>
-                    <p class="hero-tagline" style="font-size: 0.9rem; color: var(--accent-cyan); font-weight: 600; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 10px;">Data-Driven Problem Solver</p>
-                    <h1 id="hero-title" style="font-size: 5rem;">Madusha Deshan</h1>
-                    <p id="hero-subtitle" style="font-size: 1.2rem;">Business Analytics Undergraduate @ University of Moratuwa</p>
-                    <div class="hero-btns" style="margin-top: 32px;">
-                        <a href="#projects" class="cta-button">Selected Work</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <!-- About Section -->
-        <section id="about" class="about-section">
-            <div class="about-grid">
-                <div class="about-text">
-                    <span class="tag" style="margin-bottom: 20px;">ABOUT ME</span>
-                    <h2>Curious mind.<br><span style="color: var(--accent-blue);">Data-driven heart.</span></h2>
-                    <p>Business Analytics undergraduate at the University of Moratuwa with a strong foundation in turning complex data into meaningful insights.</p>
-                    <p>I specialize in identifying growth opportunities and delivering actionable recommendations that support strategic decision-making.</p>
-                    <div class="glass glow-card" style="padding: 30px; margin-top: 40px; border-left: 4px solid var(--accent-blue);">
-                        <span style="font-size: 0.8rem; font-weight: 800; color: var(--accent-blue); text-transform: uppercase;">Career Goal</span>
-                        <p style="margin: 10px 0 0 0; color: var(--text-primary); font-weight: 600;">Become a professional Business Analyst, building intelligent models and uncovering insights that solve meaningful real-world problems.</p>
-                    </div>
-                </div>
+<main>
+<!-- One set of 9,569 dots, four pictures. Scroll position picks the picture. -->
+<section class="story" id="top" aria-label="Introduction">
+  <div class="stage">
+    <canvas id="dots" role="img" aria-label="Portrait of Madusha Deshan drawn in dots, which rearrange into charts as you scroll"></canvas>
+    <noscript><img class="fallback" src="profile.jpg" alt="Madusha Deshan"></noscript>
+    <div id="labels" aria-hidden="true"></div>
 
-                <div class="about-cards-grid">
-                    <div class="about-mini-card glass glow-card">
-                        <i data-lucide="graduation-cap"></i>
-                        <h4>Education</h4>
-                        <p>BBsc.(Hons) Business Analytics, University of Moratuwa (2022-Present)</p>
-                    </div>
-                    <div class="about-mini-card glass glow-card">
-                        <i data-lucide="target"></i>
-                        <h4>Focus</h4>
-                        <p>Data Modeling, Trend Analysis, & Strategic Insights</p>
-                    </div>
-                    <div class="about-mini-card glass glow-card">
-                        <i data-lucide="layers"></i>
-                        <h4>Stack</h4>
-                        <p>Python, SQL, Power BI, Tableau, R Studio</p>
-                    </div>
-                    <div class="about-mini-card glass glow-card">
-                        <i data-lucide="users"></i>
-                        <h4>Soft Skills</h4>
-                        <p>Analytical thinking, Leadership, & Critical thinking</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Education Section -->
-        <section id="education" class="education-section">
-            <div class="container" style="text-align: center; margin-bottom: 60px;">
-                <h2 style="font-size: 3rem; margin-bottom: 10px;">Academic <span style="color: var(--accent-blue);">Background</span></h2>
-                <p style="color: var(--text-secondary);">Educational journey and significant achievements.</p>
-            </div>
-
-            <div class="education-timeline">
-                <!-- University -->
-                <div class="edu-card glass glow-card">
-                    <div class="edu-dot"></div>
-                    <div class="edu-header">
-                        <div class="edu-content">
-                            <h3>University of Moratuwa</h3>
-                            <p class="edu-degree">BBsc. (Hons) in Business Analytics</p>
-                        </div>
-                        <span class="edu-year">2022 — 2026</span>
-                    </div>
-                    <ul class="edu-details">
-                        <li><i data-lucide="check-circle"></i> Specializing in turning data into strategic business insights.</li>
-                        <li><i data-lucide="check-circle"></i> Skills: Power BI, SQL, Finance, ERP, Excel, Data Analysis.</li>
-                    </ul>
-                </div>
-
-                <!-- School -->
-                <div class="edu-card glass glow-card">
-                    <div class="edu-dot"></div>
-                    <div class="edu-header">
-                        <div class="edu-content">
-                            <h3>Anuradhapura Central College</h3>
-                            <p class="edu-degree">Secondary Education</p>
-                        </div>
-                        <span class="edu-year">2011 — 2020</span>
-                    </div>
-                    <ul class="edu-details" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
-                        <div>
-                            <p style="font-weight: 600; color: var(--text-primary); margin-bottom: 10px;">Academic Excellence</p>
-                            <li><i data-lucide="award"></i> Obtained 9A's in O/L examinations.</li>
-                            <li><i data-lucide="award"></i> 3A's in A/L Commerce (Ranked 20th in District).</li>
-                        </div>
-                        <div>
-                            <p style="font-weight: 600; color: var(--text-primary); margin-bottom: 10px;">Leadership & Sports</p>
-                            <li><i data-lucide="trophy"></i> Captain of the Under-17 Cricket Team.</li>
-                            <li><i data-lucide="users"></i> Head Prefect of Commerce Section (2018-19).</li>
-                        </div>
-                    </ul>
-                </div>
-
-                <!-- Professional -->
-                <div class="edu-card glass glow-card">
-                    <div class="edu-dot"></div>
-                    <div class="edu-header">
-                        <div class="edu-content">
-                            <h3>Institute of Chartered Accountants of Sri Lanka</h3>
-                            <p class="edu-degree">Registered Member</p>
-                        </div>
-                        <span class="edu-year">Present</span>
-                    </div>
-                    <ul class="edu-details">
-                        <li><i data-lucide="trending-up"></i> Currently following Business Level 01.</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- Professional Experience & Leadership Section -->
-        <section id="experience" class="experience-section">
-            <div class="container" style="text-align: center; margin-bottom: 60px;">
-                <h2 style="font-size: 3rem; margin-bottom: 10px;">Professional <span style="color: var(--accent-blue);">Experience</span></h2>
-                <p style="color: var(--text-secondary);">Leadership roles and contributions to the business analytics community.</p>
-            </div>
-
-            <div class="experience-walkthrough">
-                <!-- Left: Visual Impact -->
-                <div class="experience-visual-side">
-                    <div class="sticky-visual">
-                        <img src="Experiances/Junior Tresurer.jpeg" alt="Professional Journey" class="journey-img glass">
-                        <div class="impact-badge glass">
-                            <span class="tag">STRATEGIC IMPACT</span>
-                            <p>Driving data-centric financial leadership across Sri Lanka's leading student-led analytical organizations.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right: Timeline Walkthrough -->
-                <div class="timeline-feed">
-                    <!-- CodeAlpha -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass glow-card">
-                            <div class="timeline-header">
-                                <span class="timeline-org">CodeAlpha</span>
-                                <span class="timeline-date">Nov 2025</span>
-                            </div>
-                            <h3>Data Analytics Intern</h3>
-                            <ul class="timeline-bullets">
-                                <li>Executed complex data processing workflows on diverse datasets.</li>
-                                <li>Developed predictive models to extract actionable business insights.</li>
-                                <li>Collaborated on data visualization projects using modern analytical tools.</li>
-                            </ul>
-                            <div class="timeline-footer">
-                                <a href="Experiances/Code Alpha - Internship/Offer Letter.pdf" target="_blank" class="doc-link"><i data-lucide="file-text"></i> Offer Letter</a>
-                                <a href="Experiances/Code Alpha - Internship/Certificate.pdf" target="_blank" class="doc-link"><i data-lucide="award"></i> Certificate</a>
-                                <a href="Experiances/Code Alpha - Internship/Completion of Internship & Issuance of LOR.pdf" target="_blank" class="doc-link"><i data-lucide="star"></i> LOR</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- SOBA -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass glow-card">
-                            <div class="timeline-header">
-                                <span class="timeline-org">Society of Business Analytics (SOBA)</span>
-                                <span class="timeline-date">Feb 2025 — Feb 2026</span>
-                            </div>
-                            <h3>Junior Treasurer</h3>
-                            <ul class="timeline-bullets">
-                                <li>Managing financial stewardship for the 2025 Executive Board.</li>
-                                <li>Implementing data-driven budget allocation and accountability frameworks.</li>
-                                <li>Strategizing financial sustainability for society-wide analytics initiatives.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- CBA Head -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass glow-card">
-                            <div class="timeline-header">
-                                <span class="timeline-org">Colombo Business Analytics Forum</span>
-                                <span class="timeline-date">Feb 2025 — Sep 2025</span>
-                            </div>
-                            <h3>Head of Finance Pillar</h3>
-                            <ul class="timeline-bullets">
-                                <li>Led the financial vertical for Sri Lanka's premier analytics forum.</li>
-                                <li>Optimized resource allocation through predictive budgeting models.</li>
-                                <li>Ensured transparent fiscal management for large-scale corporate networking events.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- CBA Logistics -->
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass glow-card">
-                            <div class="timeline-header">
-                                <span class="timeline-org">Colombo Business Analytics Forum</span>
-                                <span class="timeline-date">Apr 2024 — Aug 2024</span>
-                            </div>
-                            <h3>Organizing Committee Member – Logistics</h3>
-                            <ul class="timeline-bullets">
-                                <li>Coordinated operational workflows for high-profile industry-tech bridge events.</li>
-                                <li>Utilized data-backed scheduling to ensure seamless event execution.</li>
-                                <li>Managed stakeholder communications across multiple logistics domains.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CBA Forum 2024 Section -->
-        <section id="forum" class="forum-section">
-            <div class="forum-container">
-                <div class="forum-info">
-                    <span class="tag" style="margin-bottom: 20px;">FORUM 2024</span>
-                    <h2 style="font-size: 3rem; margin-bottom: 20px;">Colombo Business <br><span style="color: var(--accent-blue);">Analytics Forum 2024</span></h2>
-                    <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 30px;">
-                        Served as a key member of the <strong>Logistics Committee</strong> for this flagship event. The forum successfully connected 100+ industry leaders with technology providers, fostering an ecosystem for digital transformation and strategic networking.
-                    </p>
-                    <div class="partner-list" style="justify-content: flex-start; margin-top: 0;">
-                        <span class="partner-tag">MAS Holdings</span>
-                        <span class="partner-tag">KPMG</span>
-                        <span class="partner-tag">PickMe</span>
-                        <span class="partner-tag">WorkHub24</span>
-                        <span class="partner-tag">WIA Systems</span>
-                    </div>
-                </div>
-                <div class="forum-visual">
-                    <div class="slider-container glass">
-                        <div id="cba-2024-slider" class="slider-track">
-                            <img src="Experiances/CBA Forum 2024/1726796284160.jpeg" alt="CBA">
-                            <img src="Experiances/CBA Forum 2024/1726796334053.jpeg" alt="CBA">
-                            <img src="Experiances/CBA Forum 2024/1726796361539.jpeg" alt="CBA">
-                            <img src="Experiances/CBA Forum 2024/1726796380917.jpeg" alt="CBA">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CBA Forum 2025 Section -->
-        <section id="forum2025" class="forum-section" style="background: rgba(var(--accent-blue-rgb), 0.05);">
-            <div class="forum-container" style="grid-template-columns: 1fr 1fr;">
-                <div class="forum-visual" style="grid-column: 1;">
-                    <div class="slider-container glass">
-                        <div id="cba-2025-slider" class="slider-track">
-                            <img src="Experiances/CBA Forum 2025/1760247728936.jpeg" alt="CBA">
-                            <img src="Experiances/CBA Forum 2025/1760247729248.jpeg" alt="CBA">
-                            <img src="Experiances/CBA Forum 2025/1760247729358.jpeg" alt="CBA">
-                            <img src="Experiances/CBA Forum 2025/1760247729408.jpeg" alt="CBA">
-                        </div>
-                    </div>
-                </div>
-                <div class="forum-info" style="grid-column: 2;">
-                    <span class="tag" style="margin-bottom: 20px;">FORUM 2025</span>
-                    <h2 style="font-size: 3rem; margin-bottom: 20px;">Colombo Business <br><span style="color: var(--accent-blue);">Analytics Forum 2025</span></h2>
-                    <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 30px;">
-                        Currently serving as the <strong>Head of Finance Pillar</strong> for the 2025 Forum. My role involves leading predictive budgeting strategies, optimizing financial resource allocation, and ensuring fiscal transparency for one of the region's largest business analytics gatherings.
-                    </p>
-                    <div class="partner-list" style="justify-content: flex-start; margin-top: 0;">
-                        <span class="partner-tag">Strategy Planning</span>
-                        <span class="partner-tag">Financial Modeling</span>
-                        <span class="partner-tag">Resource Optimization</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Publications Section -->
-        <section id="publications" class="publications-section">
-            <div class="container" style="text-align: center; margin-bottom: 60px;">
-                <h2 style="font-size: 3rem; margin-bottom: 10px;">Research <span style="color: var(--accent-blue);">Publications</span></h2>
-                <p style="color: var(--text-secondary);">Academic contributions and research findings in Business & Information.</p>
-            </div>
-
-            <div class="publication-card glass glow-card">
-                <div class="pub-icon">
-                    <i data-lucide="book-open" style="width: 32px; height: 32px;"></i>
-                </div>
-                <div class="pub-content">
-                    <span class="pub-conference">ICBI 2025 — 16th International Conference on Business and Information</span>
-                    <h3>The Impact of Financial Leverage on Firm Profitability: An Empirical Study of Sri Lankan Healthcare Companies (2020-2024)</h3>
-                    <p class="pub-authors">W.G.K.M. Deshan, Sulanie Perera, Tiloka De Silva</p>
-                    
-                    <div style="position: relative; margin: 20px 0; cursor: pointer;" onclick="openLightbox(['Research/1.png', 'Research/PXL_20251125_024815237.jpg', 'Research/PXL_20251125_024927072.jpg', 'Research/PXL_20251125_034927961.jpg', 'Research/PXL_20251125_074711970.jpg', 'Research/PXL_20251125_084721395.jpg', 'Research/PXL_20251125_093833780.jpg'])">
-                        <img src="Research/1.png" alt="Research Presentation ICBI 2025" class="experience-img glass" style="width: 100%; border-radius: 15px; border: 1px solid var(--border);">
-                        <span style="position: absolute; bottom: 20px; right: 20px; font-size: 0.7rem; color: var(--accent-blue); font-weight: 600; background: rgba(0,0,0,0.6); padding: 5px 12px; border-radius: 20px; backdrop-filter: blur(4px);">VIEW GALLERY</span>
-                    </div>
-
-                    <p class="pub-abstract">
-                        This research examines the impact of financial leverage on the profitability of healthcare companies listed on the Colombo Stock Exchange (CSE) during and post-COVID-19 era. Using panel data techniques, the study analyzes how capital structure decisions influence ROA and ROE, highlighting the significance of Interest Coverage Ratio (ICR) in driving financial performance.
-                    </p>
-                    <div class="project-tags" style="margin-bottom: 24px;">
-                        <span class="tag">Financial Analytics</span>
-                        <span class="tag">Panel Data</span>
-                        <span class="tag">Healthcare Sector</span>
-                        <span class="tag">COVID-19 Analysis</span>
-                    </div>
-                    <div class="pub-actions" style="display: flex; gap: 12px;">
-                        <a href="Research/Publication.pdf" target="_blank" class="btn-details" style="display: flex; align-items: center; justify-content: center; gap: 8px;">
-                            <i data-lucide="eye" style="width: 16px;"></i> View paper
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Selected Work Section -->
-        <section id="projects" class="container" style="padding: 100px 20px;">
-            <div style="text-align: center; margin-bottom: 60px;">
-                <h2 style="font-size: 3rem; margin-bottom: 10px;">Selected <span style="color: var(--accent-blue);">work</span></h2>
-                <p style="color: var(--text-secondary);">Dashboards, ML models and analytics built across health, agriculture, mobility and policy domains.</p>
-            </div>
-
-            <div class="filter-container">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="dashboard">Dashboard</button>
-                <button class="filter-btn" data-filter="ml">Machine Learning</button>
-                <button class="filter-btn" data-filter="analytics">Analytics</button>
-            </div>
-
-            <div class="projects-grid-v2">
-                <!-- Project: Power BI Financial Dashboard -->
-                <div class="project-card-v2" data-category="dashboard">
-                    <div class="card-img-wrapper" style="height: 250px; overflow: hidden;">
-                        <img src="Projects/Power BI/Screenshot 2026-05-16 130922.png" alt="Power BI Dashboard" style="width: 100%; height: 100%; object-fit: cover;">
-                        <span class="category-tag">Power BI</span>
-                    </div>
-                    <div class="card-content">
-                        <h3>Interactive Financial Dashboard</h3>
-                        <p>Developed a comprehensive financial dashboard to track KPIs, analyzing year-over-year growth and expense distributions to drive strategic planning.</p>
-                        <div class="project-tags" style="margin-bottom: 24px;">
-                            <span class="tag">Power BI</span>
-                            <span class="tag">DAX</span>
-                            <span class="tag">Financial Analytics</span>
-                        </div>
-                        <div class="card-footer">
-                            <a href="#" class="btn-details">Explore Case Study</a>
-                            <a href="https://github.com/Madusha27301" target="_blank" class="btn-repo"><i data-lucide="github" style="width: 16px;"></i> View Repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project: Tableau Sales Dashboard -->
-                <div class="project-card-v2" data-category="dashboard">
-                    <div class="card-img-wrapper" style="height: 250px; overflow: hidden;">
-                        <img src="Projects/Tablue/Screenshot 2026-05-16 130803.png" alt="Tableau Dashboard" style="width: 100%; height: 100%; object-fit: cover;">
-                        <span class="category-tag">Tableau</span>
-                    </div>
-                    <div class="card-content">
-                        <h3>Sales Performance Analytics</h3>
-                        <p>Built an advanced sales analytics dashboard utilizing data visualization best practices to identify regional trends and optimize inventory management.</p>
-                        <div class="project-tags" style="margin-bottom: 24px;">
-                            <span class="tag">Tableau</span>
-                            <span class="tag">Data Viz</span>
-                            <span class="tag">Sales Insights</span>
-                        </div>
-                        <div class="card-footer">
-                            <a href="#" class="btn-details">Explore Case Study</a>
-                            <a href="https://github.com/Madusha27301" target="_blank" class="btn-repo"><i data-lucide="github" style="width: 16px;"></i> View Repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 1 -->
-                <div class="project-card-v2" data-category="ml">
-                    <div class="card-img-wrapper" style="height: 250px; background: linear-gradient(45deg, #1e293b, #0f172a); display: flex; align-items: center; justify-content: center;">
-                        <i data-lucide="trending-up" style="width: 80px; height: 80px; color: rgba(255,255,255,0.8);"></i>
-                        <span class="category-tag">Machine Learning</span>
-                    </div>
-                    <div class="card-content">
-                        <h3>Stock Price Forecasting</h3>
-                        
-                        <div class="insight-panel" style="margin: 15px 0; padding: 15px; background: rgba(255,255,255,0.03); border-radius: 12px; border-left: 3px solid var(--accent-blue);">
-                            <div class="insight-item" style="margin-bottom: 10px; font-size: 0.9rem; display: flex; gap: 10px; align-items: flex-start;">
-                                <i data-lucide="brain-circuit" style="width: 18px; color: var(--accent-blue); flex-shrink: 0; margin-top: 2px;"></i>
-                                <span><strong>Model:</strong> Developed advanced <strong>LSTM-based deep learning</strong> architectures.</span>
-                            </div>
-                            <div class="insight-item" style="margin-bottom: 10px; font-size: 0.9rem; display: flex; gap: 10px; align-items: flex-start;">
-                                <i data-lucide="database" style="width: 18px; color: #f59e0b; flex-shrink: 0; margin-top: 2px;"></i>
-                                <span><strong>Coverage:</strong> Multi-stock forecasting for <strong>Intel, eBay, and Spotify</strong> assets.</span>
-                            </div>
-                            <div class="insight-item" style="font-size: 0.9rem; display: flex; gap: 10px; align-items: flex-start;">
-                                <i data-lucide="line-chart" style="width: 18px; color: #10b981; flex-shrink: 0; margin-top: 2px;"></i>
-                                <span><strong>Outcome:</strong> Achieved precise trend identification for market volatility analysis.</span>
-                            </div>
-                        </div>
-
-                        <div class="project-tags" style="margin-bottom: 24px;">
-                            <span class="tag">Python</span>
-                            <span class="tag">LSTM</span>
-                            <span class="tag">Keras</span>
-                        </div>
-                        <div class="card-footer">
-                            <a href="#" class="btn-details">Details</a>
-                            <a href="https://github.com/Madusha27301" target="_blank" class="btn-repo"><i data-lucide="github" style="width: 16px;"></i> View Repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project: Bank Churn Analytics -->
-                <div class="project-card-v2" data-category="analytics">
-                    <div class="card-img-wrapper" style="height: 250px; background: linear-gradient(135deg, #1e3a8a, #3b82f6); display: flex; align-items: center; justify-content: center;">
-                        <i data-lucide="line-chart" style="width: 80px; height: 80px; color: rgba(255,255,255,0.8);"></i>
-                        <span class="category-tag">Data Mining</span>
-                    </div>
-                    <div class="card-content">
-                        <h3>Bank Customer Churn Analytics</h3>
-                        
-                        <div class="insight-panel" style="margin: 15px 0; padding: 15px; background: rgba(255,255,255,0.03); border-radius: 12px; border-left: 3px solid var(--accent-blue);">
-                            <div class="insight-item" style="margin-bottom: 10px; font-size: 0.9rem; display: flex; gap: 10px; align-items: flex-start;">
-                                <i data-lucide="target" style="width: 18px; color: var(--accent-blue); flex-shrink: 0; margin-top: 2px;"></i>
-                                <span><strong>Performance:</strong> Optimized Random Forest model achieving <strong>87.4% prediction accuracy</strong>.</span>
-                            </div>
-                            <div class="insight-item" style="margin-bottom: 10px; font-size: 0.9rem; display: flex; gap: 10px; align-items: flex-start;">
-                                <i data-lucide="users" style="width: 18px; color: #f59e0b; flex-shrink: 0; margin-top: 2px;"></i>
-                                <span><strong>Core Insight:</strong> Older customers with lower balances identified as highest attrition risk.</span>
-                            </div>
-                            <div class="insight-item" style="font-size: 0.9rem; display: flex; gap: 10px; align-items: flex-start;">
-                                <i data-lucide="lightbulb" style="width: 18px; color: #10b981; flex-shrink: 0; margin-top: 2px;"></i>
-                                <span><strong>Strategy:</strong> Proposed targeted retention and personalized engagement to improve loyalty.</span>
-                            </div>
-                        </div>
-
-                        <div class="project-tags" style="margin-bottom: 24px;">
-                            <span class="tag">Random Forest</span>
-                            <span class="tag">87.4% Accuracy</span>
-                            <span class="tag">Predictive Analytics</span>
-                        </div>
-                        <div class="card-footer">
-                            <a href="Projects/Assignment 01/Assignment_01_Report.pdf" target="_blank" class="btn-details">Read Full Report</a>
-                            <a href="Projects/Assignment 01/Assignment_01.ipynb" target="_blank" class="btn-repo"><i data-lucide="file-code" style="width: 16px;"></i> View Code</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card-v2" data-category="analytics">
-                    <div class="card-img-wrapper" style="height: 250px;">
-                        <img src="Projects/Text Analytics/1.png" alt="McDonald's Sentiment Analytics" style="width: 100%; height: 100%; object-fit: cover;">
-                        <span class="category-tag">NLP / Analytics</span>
-                    </div>
-                    <div class="card-content">
-                        <h3>McDonald's Sentiment Analytics</h3>
-                        
-                        <div class="insight-panel" style="margin: 15px 0; padding: 15px; background: rgba(255,255,255,0.03); border-radius: 12px; border-left: 3px solid var(--accent-blue);">
-                            <div class="insight-item" style="margin-bottom: 10px; font-size: 0.9rem; display: flex; gap: 10px; align-items: flex-start;">
-                                <i data-lucide="message-square" style="width: 18px; color: var(--accent-blue); flex-shrink: 0; margin-top: 2px;"></i>
-                                <span><strong>Scale:</strong> Analyzed a massive dataset of <strong>33,000+ customer reviews</strong>.</span>
-                            </div>
-                            <div class="insight-item" style="margin-bottom: 10px; font-size: 0.9rem; display: flex; gap: 10px; align-items: flex-start;">
-                                <i data-lucide="search" style="width: 18px; color: #f59e0b; flex-shrink: 0; margin-top: 2px;"></i>
-                                <span><strong>Technique:</strong> Sentiment scoring & Topic modeling using <strong>NLTK & TextBlob</strong>.</span>
-                            </div>
-                            <div class="insight-item" style="font-size: 0.9rem; display: flex; gap: 10px; align-items: flex-start;">
-                                <i data-lucide="zap" style="width: 18px; color: #10b981; flex-shrink: 0; margin-top: 2px;"></i>
-                                <span><strong>Impact:</strong> Identified critical service pain points for data-driven operational tuning.</span>
-                            </div>
-                        </div>
-
-                        <div class="project-tags" style="margin-bottom: 24px;">
-                            <span class="tag">NLP</span>
-                            <span class="tag">Python</span>
-                            <span class="tag">Sentiment Analysis</span>
-                        </div>
-                        <div class="card-footer">
-                            <a href="#" class="btn-details">Explore Case Study</a>
-                            <a href="https://github.com/Madusha27301" target="_blank" class="btn-repo"><i data-lucide="github" style="width: 16px;"></i> View Repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="project-card-v2" data-category="dashboard">
-                    <div class="card-img-wrapper" style="background: linear-gradient(45deg, #020617, #0f172a);">
-                        <span class="category-tag">Dashboard</span>
-                    </div>
-                    <div class="card-content">
-                        <h3>Global Data Superstore</h3>
-                        <p>Interactive Power BI dashboard to visualize Global Data Superstore performance metrics.</p>
-                        <div class="project-tags" style="margin-bottom: 24px;">
-                            <span class="tag">Power BI</span>
-                            <span class="tag">DAX</span>
-                            <span class="tag">SQL</span>
-                        </div>
-                        <div class="card-footer">
-                            <a href="#" class="btn-details">Details</a>
-                            <a href="https://github.com/Madusha27301" target="_blank" class="btn-repo"><i data-lucide="github" style="width: 16px;"></i> View Repo</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Industry Visits Section -->
-        <section id="visits" class="visits-section container">
-            <div style="text-align: center; margin-bottom: 60px;">
-                <h2 style="font-size: 3rem; margin-bottom: 10px;">Industry <span style="color: var(--accent-blue);">Exposure</span></h2>
-                <p style="color: var(--text-secondary);">Bridging the gap between academic theory and real-world industrial excellence.</p>
-            </div>
-
-            <div class="visits-grid">
-                <!-- CodeGen -->
-                <div class="visit-card glass glow-card" onclick="openLightbox(['Industry Visits/Code Gen/1740545034157.jpeg', 'Industry Visits/Code Gen/1740545040078.jpeg', 'Industry Visits/Code Gen/1740545044779.jpeg'])">
-                    <span class="visit-badge">AI & INNOVATION</span>
-                    <img src="Industry Visits/Code Gen/1740545044779.jpeg" alt="CodeGen Visit" class="visit-img">
-                    <div class="visit-overlay">
-                        <h3>CodeGen International</h3>
-                        <p>Analyzed AI-driven architectures and predictive solution frameworks to understand how large-scale data informs cutting-edge IT innovations.</p>
-                        <span style="font-size: 0.7rem; color: var(--accent-blue); font-weight: 600;">VIEW GALLERY</span>
-                    </div>
-                </div>
-
-                <!-- MAS -->
-                <div class="visit-card glass glow-card" onclick="openLightbox(['Industry Visits/A059/1735778932785.jpeg', 'Industry Visits/A059/1740586836759.jpeg'])">
-                    <span class="visit-badge">SUSTAINABILITY</span>
-                    <img src="Industry Visits/A059/1735778932785.jpeg" alt="MAS Intimates Visit" class="visit-img">
-                    <div class="visit-overlay">
-                        <h3>MAS Intimates - Thurulie</h3>
-                        <p>Explored process optimization through industrial data analytics, focusing on how data-driven sustainability drives excellence in manufacturing.</p>
-                        <span style="font-size: 0.7rem; color: var(--accent-blue); font-weight: 600;">VIEW GALLERY</span>
-                    </div>
-                </div>
-
-                <!-- Link Natural -->
-                <div class="visit-card glass glow-card" onclick="openLightbox(['Industry Visits/Link Natural/1714908927662.jpeg', 'Industry Visits/Link Natural/1714908936515.jpeg'])">
-                    <span class="visit-badge">PRECISION MFG</span>
-                    <img src="Industry Visits/Link Natural/1714908936515.jpeg" alt="Link Natural Visit" class="visit-img">
-                    <div class="visit-overlay">
-                        <h3>Link Natural Products</h3>
-                        <p>Analyzed precision manufacturing data and supply chain efficiency in Ayurvedic medicine production frameworks.</p>
-                        <span style="font-size: 0.7rem; color: var(--accent-blue); font-weight: 600;">VIEW GALLERY</span>
-                    </div>
-                </div>
-
-                <!-- Teejay -->
-                <div class="visit-card glass glow-card" onclick="openLightbox(['Industry Visits/Teejay/1701580774947.jpeg'])">
-                    <span class="visit-badge">DATA ANALYTICS</span>
-                    <img src="Industry Visits/Teejay/1701580774947.jpeg" alt="Teejay Lanka Visit" class="visit-img">
-                    <div class="visit-overlay">
-                        <h3>Teejay Lanka PLC</h3>
-                        <p>Gained a data-centric perspective on end-to-end manufacturing, observing how real-time production metrics optimize supply chain performance.</p>
-                        <span style="font-size: 0.7rem; color: var(--accent-blue); font-weight: 600;">VIEW GALLERY</span>
-                    </div>
-                </div>
-
-                <!-- Toyota -->
-                <div class="visit-card glass glow-card" onclick="openLightbox(['Industry Visits/Toyota/1735781022404.jpeg', 'Industry Visits/Toyota/1735781024028.jpeg'])">
-                    <span class="visit-badge">ERP SYSTEMS</span>
-                    <img src="Industry Visits/Toyota/1735781024028.jpeg" alt="Toyota Lanka Visit" class="visit-img">
-                    <div class="visit-overlay">
-                        <h3>Toyota Lanka</h3>
-                        <p>Studied ERP data architectures (IFS) and integration strategies to understand how centralized business intelligence empowers decision-making.</p>
-                        <span style="font-size: 0.7rem; color: var(--accent-blue); font-weight: 600;">VIEW GALLERY</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Achievements Section -->
-        <section id="achievements" class="achievements-section container">
-            <div style="text-align: center; margin-bottom: 60px;">
-                <h2 style="font-size: 3rem; margin-bottom: 10px;">Awards & <span style="color: var(--accent-blue);">Achievements</span></h2>
-                <p style="color: var(--text-secondary);">Recognitions and victories in national & university-level competitions.</p>
-            </div>
-
-            <div class="achievements-grid">
-                <!-- DataXplore 2025 -->
-                <div class="achievement-card glass glow-card">
-                    <div class="card-img-wrapper" style="height: 350px; position: relative; overflow: hidden;">
-                        <img src="Experiances/Achivements/DataXplore/1742046102990.jpeg" alt="DataXplore 2025" style="width: 100%; height: 100%; object-fit: cover;">
-                        <span class="category-tag" style="position: absolute; top: 20px; left: 20px;">Competition</span>
-                    </div>
-                    <div class="card-content" style="padding: 30px;">
-                        <h3 style="font-size: 1.8rem; margin-bottom: 15px;">DataXplore 2025 — Data Wizards</h3>
-                        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 25px;">
-                            Developed a predictive machine learning model to mitigate hotel booking cancellations ($1.49M revenue loss). Leveraged Logistic Regression, PCA, and K-Means for customer segmentation and dynamic pricing strategies.
-                        </p>
-                        <div class="project-tags" style="margin-bottom: 30px;">
-                            <span class="tag">Predictive Analytics</span>
-                            <span class="tag">Machine Learning</span>
-                            <span class="tag">Revenue Management</span>
-                        </div>
-                        <div class="card-footer" style="display: flex; gap: 15px;">
-                            <a href="#" class="btn-details" style="flex: 1; text-align: center;">Full Case Study</a>
-                            <a href="https://github.com/Madusha27301" target="_blank" class="btn-repo" style="flex: 1; text-align: center; background: var(--accent-blue); color: white; border: none;"><i data-lucide="github" style="width: 16px;"></i> View Repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Envision'24 -->
-                <div class="achievement-card glass glow-card" onclick="openLightbox(['Experiances/Achivements/NSBM Competition/1729247137254.jpeg', 'Experiances/Achivements/NSBM Competition/1731303534709.jpeg', 'Experiances/Achivements/NSBM Competition/1731303537608.jpeg', 'Experiances/Achivements/NSBM Competition/1731303538924.jpeg', 'Experiances/Achivements/NSBM Competition/1731303540141.jpeg'])">
-                    <div class="card-img-wrapper" style="height: 350px; position: relative; overflow: hidden;">
-                        <img src="Experiances/Achivements/NSBM Competition/1731303538924.jpeg" alt="Envision'24 Advertainment" style="width: 100%; height: 100%; object-fit: cover;">
-                        <span class="category-tag" style="position: absolute; top: 20px; left: 20px;">Competition</span>
-                    </div>
-                    <div class="card-content" style="padding: 30px;">
-                        <h3 style="font-size: 1.8rem; margin-bottom: 15px;">Envision'24 — 3rd Place</h3>
-                        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 25px;">
-                            Secured 3rd place in this national Inter-University competition. Our team pushed the boundaries of creativity and strategic innovation to deliver an impactful solution in the realm of advertainment.
-                        </p>
-                        <div class="project-tags" style="margin-bottom: 30px;">
-                            <span class="tag">Creativity</span>
-                            <span class="tag">Innovation</span>
-                            <span class="tag">Inter-University</span>
-                        </div>
-                        <div class="card-footer" style="display: flex; gap: 15px;">
-                            <a href="#" class="btn-details" style="flex: 1; text-align: center;">VIEW GALLERY</a>
-                            <a href="https://github.com/Madusha27301" target="_blank" class="btn-repo" style="flex: 1; text-align: center; background: var(--accent-blue); color: white; border: none;"><i data-lucide="github" style="width: 16px;"></i> View Repo</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="contact-section">
-            <div class="container" style="text-align: center; margin-bottom: 60px;">
-                <h2 style="font-size: 3.5rem; margin-bottom: 10px;">Let's <span style="color: var(--accent-blue);">connect</span></h2>
-                <p style="color: var(--text-secondary);">Open to internships, collaborations and a friendly chat about data.</p>
-            </div>
-
-            <div class="contact-grid">
-                <!-- Contact Info -->
-                <div class="contact-info">
-                    <a href="mailto:madushadeshan27301@gmail.com" class="contact-card glass glow-card" style="text-decoration: none;">
-                        <div class="contact-icon">
-                            <i data-lucide="mail"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h4>Email</h4>
-                            <p>madushadeshan27301@gmail.com</p>
-                        </div>
-                    </a>
-
-                    <a href="tel:0716980608" class="contact-card glass glow-card" style="text-decoration: none;">
-                        <div class="contact-icon">
-                            <i data-lucide="phone"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h4>Phone</h4>
-                            <p>071-6980608</p>
-                        </div>
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/madusha-deshan" target="_blank" class="contact-card glass glow-card" style="text-decoration: none;">
-                        <div class="contact-icon">
-                            <i data-lucide="linkedin"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h4>LinkedIn</h4>
-                            <p>in/madusha-deshan</p>
-                        </div>
-                    </a>
-
-                    <a href="https://github.com/Madusha27301" target="_blank" class="contact-card glass glow-card" style="text-decoration: none;">
-                        <div class="contact-icon">
-                            <i data-lucide="github"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h4>GitHub</h4>
-                            <p>@Madusha27301</p>
-                        </div>
-                    </a>
-                </div>
-
-                <!-- Contact Form -->
-                <form class="contact-form glass glow-card">
-                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 24px;">
-                        <div class="form-group">
-                            <label>Name</label>
-                            <input type="text" class="form-input" placeholder="Your name">
-                        </div>
-                        <div class="form-group">
-                            <label>Email</label>
-                            <input type="email" class="form-input" placeholder="you@email.com">
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <label>Message</label>
-                        <textarea class="form-input" placeholder="Tell me about your project or opportunity..."></textarea>
-                    </div>
-                    <button type="submit" class="cta-button" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 12px; height: 56px;">
-                        Send Message <i data-lucide="send" style="width: 18px;"></i>
-                    </button>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <footer style="padding: 60px; text-align: center; color: var(--text-secondary); font-size: 0.8rem;">
-        <p>&copy; 2026 Madusha Deshan. All rights reserved.</p>
-    </footer>
-
-    <!-- Lightbox Modal -->
-    <div id="lightbox" class="modal">
-        <span class="modal-close" onclick="closeLightbox()">&times;</span>
-        <div class="modal-nav modal-prev" onclick="changeImage(-1)">&#10094;</div>
-        <img class="modal-content" id="lightbox-img">
-        <div class="modal-nav modal-next" onclick="changeImage(1)">&#10095;</div>
+    <div class="panel hero on">
+      <h1>Madusha<br>Deshan</h1>
+      <p class="lead">Business analytics undergraduate at the University of Moratuwa, Sri Lanka. I turn complex data into recommendations people can act on.</p>
+      <p class="btns"><a class="btn" href="#work">See the work</a><a class="btn ghost" href="#contact">Get in touch</a></p>
+      <p class="note">This portrait is made of 9,569 dots, one for each customer in my bank churn study. Scroll to put them to work.</p>
     </div>
 
-    <!-- Scripts -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script src="script.js"></script>
-    <script>
-        lucide.createIcons();
-    </script>
+    <div class="panel">
+      <h2>One in five customers left the bank</h2>
+      <p>Each dot is a customer. The 1,892 in red closed their account. Age was the strongest signal, and customers in Germany left more often than those in France or Spain.</p>
+      <p>My tuned random forest reached <strong>87.4% accuracy</strong> on a class-balanced test set.</p>
+    </div>
+
+    <div class="panel">
+      <h2>People love it or they’re furious</h2>
+      <p>The same dots, now standing in for 33,396 McDonald’s reviews. One-star and five-star ratings make up 59% of them.</p>
+      <p>A classifier trained on the review text matched the sentiment labels <strong>90.4%</strong> of the time.</p>
+    </div>
+
+    <div class="panel">
+      <h2>Sales nearly tripled in four years</h2>
+      <p>Each dot is now about $212,000 of net sales. My Power BI report follows $2.03bn from 2013 to 2016.</p>
+      <p>Saturday was the biggest day of the week, and the fourth quarter was the biggest of the year.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="head">
+    <h2>Work</h2>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" aria-pressed="true" data-f="all">All</button>
+      <button type="button" aria-pressed="false" data-f="dashboard">Dashboards</button>
+      <button type="button" aria-pressed="false" data-f="ml">Machine learning</button>
+      <button type="button" aria-pressed="false" data-f="analytics">Analytics</button>
+    </div>
+  </div>
+
+  <div id="projects">
+  <article class="proj" data-c="ml analytics">
+    <div class="fig"><b>87.4%</b><span>accuracy, class-balanced test set</span></div>
+    <div class="txt">
+      <h3>Bank customer churn</h3>
+      <p>Five algorithms compared on 9,569 customer records, from cleaning and feature engineering to tuning and retention strategy. Older, less active customers carried the highest risk.</p>
+      <p class="tags">Python, scikit-learn, SMOTE, random forest</p>
+      <p class="links"><a href="Projects/Assignment 01/Assignment_01_Report.pdf" target="_blank" rel="noopener">Read the report</a><a href="https://github.com/Madusha27301/Portfolio/blob/main/Projects/Assignment%2001/Assignment_01.ipynb" target="_blank" rel="noopener">Open the notebook</a></p>
+    </div>
+    <figure class="vis bars">
+      <figcaption>Share of leaving customers each model caught, on the original data mix</figcaption>
+      <div style="--v:44"><span>Random forest</span><i class="hot"></i><b>44%</b></div>
+      <div style="--v:37"><span>SVM, tuned</span><i></i><b>37%</b></div>
+      <div style="--v:36"><span>Decision tree, tuned</span><i></i><b>36%</b></div>
+      <div style="--v:29"><span>Nearest neighbours, tuned</span><i></i><b>29%</b></div>
+      <div style="--v:27"><span>Logistic regression</span><i></i><b>27%</b></div>
+      <p>Balancing the classes with SMOTE and tuning the forest raised this to 88% on a balanced test set.</p>
+    </figure>
+  </article>
+
+  <article class="proj" data-c="dashboard">
+    <div class="fig"><b>$2.03bn</b><span>net sales tracked, 2013 to 2016</span></div>
+    <div class="txt">
+      <h3>Sales analysis dashboard</h3>
+      <p>A four-page Power BI report covering sales, location and product. It breaks net sales down by quarter, weekday and customer grade to support planning.</p>
+      <p class="tags">Power BI, DAX, financial analytics</p>
+    </div>
+    <button class="vis shot" type="button" data-g="powerbi"><img src="assets/img/powerbi-1.webp" width="1326" height="746" loading="lazy" alt="Power BI sales dashboard with quarterly sales, weekday sales and customer grade charts"></button>
+  </article>
+
+  <article class="proj" data-c="dashboard">
+    <div class="fig"><b>1.47M</b><span>profit split across three segments</span></div>
+    <div class="txt">
+      <h3>Superstore performance</h3>
+      <p>A Tableau dashboard of regional sales, shipping cost and discounts, built to spot regional trends and guide inventory. Consumers bring in half of all profit.</p>
+      <p class="tags">Tableau, data visualisation, sales insights</p>
+    </div>
+    <button class="vis shot" type="button" data-g="tableau"><img src="assets/img/tableau-1.webp" width="1366" height="768" loading="lazy" alt="Tableau Superstore dashboard with category sales, shipping cost, a world map and profit by segment"></button>
+  </article>
+
+  <article class="proj" data-c="ml analytics">
+    <div class="fig"><b>33,396</b><span>customer reviews analysed</span></div>
+    <div class="txt">
+      <h3>McDonald’s review sentiment</h3>
+      <p>Cleaned and scored every review for sentiment, then trained a text classifier to predict it. The results point to the service problems customers mention most.</p>
+      <p class="tags">Python, NLTK, TF-IDF, logistic regression</p>
+      <p class="links"><a href="https://github.com/Madusha27301/Portfolio/blob/main/Projects/Text%20Analytics/Text%20Analytics.ipynb" target="_blank" rel="noopener">Open the notebook</a></p>
+    </div>
+    <button class="vis shot" type="button" data-g="reviews"><img src="assets/img/reviews-1.webp" width="759" height="376" loading="lazy" alt="Word cloud from the reviews, led by food, order, location and excellent"></button>
+  </article>
+
+  <article class="proj small" data-c="ml">
+    <div class="fig"><b>LSTM</b><span>deep learning on time series</span></div>
+    <div class="txt">
+      <h3>Stock price forecasting</h3>
+      <p>Recurrent neural networks that forecast prices for Intel, eBay and Spotify and pick out the trend through volatile periods.</p>
+      <p class="tags">Python, Keras, LSTM</p>
+    </div>
+  </article>
+
+  <article class="proj small" data-c="dashboard">
+    <div class="fig"><b>DAX</b><span>measures over SQL data</span></div>
+    <div class="txt">
+      <h3>Global Data Superstore</h3>
+      <p>An interactive Power BI dashboard of worldwide store performance.</p>
+      <p class="tags">Power BI, DAX, SQL</p>
+    </div>
+  </article>
+  </div>
+  <p class="more"><a href="https://github.com/Madusha27301" target="_blank" rel="noopener">More on GitHub</a></p>
+</section>
+
+<section class="band dark" id="research">
+  <div class="head"><h2>Research</h2></div>
+  <div class="paper">
+    <div>
+      <h3>More debt meant lower profits for Sri Lankan healthcare firms</h3>
+      <p>I presented this paper at ICBI 2025, the 16th International Conference on Business and Information. It uses panel data on healthcare companies listed on the Colombo Stock Exchange from 2020 to 2024, during and after COVID-19.</p>
+      <figure class="coef">
+        <figcaption>Effect on profitability, regression coefficient with one standard error either side</figcaption>
+        <svg id="coef" role="img" aria-label="Debt-to-equity lowers return on assets by 3.72 and return on equity by 7.05. Interest coverage raises them by 3.42 and 3.74. Firm size raises them by 2.37 and 5.44."></svg>
+      </figure>
+      <p class="cite"><em>The Impact of Financial Leverage on Firm Profitability: An Empirical Study of Sri Lankan Healthcare Equipment and Services Companies During and Post-COVID-19 Era (2020-2024)</em>. W.G.K.M. Deshan, Sulanie Perera, Tiloka De Silva.</p>
+      <p><a class="btn" href="Research/Publication.pdf" target="_blank" rel="noopener">Read the paper</a></p>
+    </div>
+    <button class="photo" type="button" data-g="paper"><img src="assets/img/paper-1.webp" srcset="assets/img/paper-1-s.webp 800w, assets/img/paper-1.webp 1600w" sizes="(max-width:900px) 92vw, 46vw" width="1600" height="900" loading="lazy" alt="Madusha presenting the paper to an audience at ICBI 2025"><span>7 photos</span></button>
+  </div>
+</section>
+
+<section class="band" id="experience">
+  <div class="head"><h2>Experience</h2></div>
+  <ol class="roles">
+    <li><p class="when">Nov 2025</p><div><h3>Data analytics intern</h3><p class="org">CodeAlpha, virtual internship</p></div>
+      <div><p>Processed varied datasets, built predictive models and worked with others on data visualisation projects.</p>
+      <p class="links"><a href="Experiances/Code Alpha - Internship/Certificate.pdf" target="_blank" rel="noopener">Certificate</a><a href="Experiances/Code Alpha - Internship/Completion of Internship &amp; Issuance of LOR.pdf" target="_blank" rel="noopener">Recommendation letter</a><a href="Experiances/Code Alpha - Internship/Offer Letter.pdf" target="_blank" rel="noopener">Offer letter</a></p></div></li>
+    <li><p class="when">Feb 2025 to Feb 2026</p><div><h3>Junior treasurer</h3><p class="org">Society of Business Analytics (SOBA)</p></div>
+      <div><p>Managed the society’s finances on the 2025 executive board, with data-driven budgets and clear accountability.</p><p class="links"><button type="button" data-g="soba">See the 2025 board</button></p></div></li>
+    <li><p class="when">Feb to Sep 2025</p><div><h3>Head of finance pillar</h3><p class="org">Colombo Business Analytics Forum</p></div>
+      <div><p>Led finance for the forum: predictive budgeting, resource allocation and transparent reporting for a large corporate event.</p></div></li>
+    <li><p class="when">Apr to Aug 2024</p><div><h3>Organising committee, logistics</h3><p class="org">Colombo Business Analytics Forum</p></div>
+      <div><p>Coordinated operations, scheduling and stakeholder communication across the event.</p></div></li>
+  </ol>
+</section>
+
+<section class="band red" id="forum">
+  <div class="head"><h2>Colombo Business Analytics Forum</h2>
+  <p>Two years on the team behind a forum that brings industry leaders and technology providers together. The 2024 event connected more than 100 of them, with partners including MAS Holdings, KPMG, PickMe, WorkHub24 and WIA Systems.</p></div>
+  <div class="strip" data-strip="cba25" data-label="Forum 2025, head of finance" tabindex="0" role="region" aria-label="Forum 2025 photos"></div>
+  <div class="strip" data-strip="cba24" data-label="Forum 2024, logistics" tabindex="0" role="region" aria-label="Forum 2024 photos"></div>
+</section>
+
+<section class="band" id="awards">
+  <div class="head"><h2>Awards</h2></div>
+  <div class="awards">
+    <article>
+      <button class="photo" type="button" data-g="env"><img src="assets/img/env-1.webp" srcset="assets/img/env-1-s.webp 800w, assets/img/env-1.webp 1600w" sizes="(max-width:900px) 92vw, 46vw" width="1600" height="1200" loading="lazy" alt="The Envision’24 stage seen from the audience"><span>5 photos</span></button>
+      <h3><b>3rd place</b> Envision’24</h3>
+      <p>An inter-university advertainment competition at NSBM Green University. Our team, Envision Mora, was recognised for creative strategy.</p>
+    </article>
+    <article>
+      <button class="photo" type="button" data-g="dx"><img src="assets/img/dx-1.webp" srcset="assets/img/dx-1-s.webp 800w, assets/img/dx-1.webp 1600w" sizes="(max-width:900px) 92vw, 46vw" width="1600" height="900" loading="lazy" alt="The four Data Wizards team members at Estadistica 2025"><span>4 photos</span></button>
+      <h3><b>$1.49M</b> DataXplore 2025</h3>
+      <p>That’s the revenue hotels lost to cancellations and no-shows in the data our team, Data Wizards, analysed. We used logistic regression, PCA and K-means to segment guests and shape pricing, and found 56.7% of cancellations came from online bookings.</p>
+    </article>
+  </div>
+</section>
+
+<section class="visits" id="visits">
+  <div class="band head"><h2>Inside industry</h2><p>Five company visits, looking at how data runs the work.</p></div>
+  <div class="doors">
+    <button type="button" data-g="codegen" style="--i:url(assets/img/codegen-1.webp)"><span><b>CodeGen International</b><em>AI-driven architecture and predictive solutions in practice</em></span></button>
+    <button type="button" data-g="mas" style="--i:url(assets/img/mas-1.webp)"><span><b>MAS Intimates, Thurulie</b><em>Process data behind sustainable manufacturing</em></span></button>
+    <button type="button" data-g="link" style="--i:url(assets/img/link-1.webp)"><span><b>Link Natural Products</b><em>Precision production and supply chains in Ayurvedic medicine</em></span></button>
+    <button type="button" data-g="teejay" style="--i:url(assets/img/teejay-1.webp)"><span><b>Teejay Lanka</b><em>Real-time production metrics, end to end</em></span></button>
+    <button type="button" data-g="toyota" style="--i:url(assets/img/toyota-2.webp)"><span><b>Toyota Lanka</b><em>How a central ERP system (IFS) supports decisions</em></span></button>
+  </div>
+</section>
+
+<section class="band" id="background">
+  <div class="head"><h2>Background</h2></div>
+  <ol class="roles">
+    <li><p class="when">2022 to 2026</p><div><h3>University of Moratuwa</h3><p class="org">BBSc (Hons) in Business Analytics</p></div><div><p>Data analysis, finance, ERP and business intelligence, with the goal of becoming a business analyst who builds models for real problems.</p></div></li>
+    <li><p class="when">Present</p><div><h3>Institute of Chartered Accountants of Sri Lanka</h3><p class="org">Registered member</p></div><div><p>Following Business Level 01.</p></div></li>
+    <li><p class="when">2011 to 2020</p><div><h3>Anuradhapura Central College</h3><p class="org">Secondary education</p></div><div><p>3 As in A/L Commerce, ranked 20th in the district, and 9 As at O/L. Captain of the under-17 cricket team and head prefect of the commerce section.</p></div></li>
+  </ol>
+  <div class="tools" id="skills">
+    <h3>Tools</h3>
+    <p>Python, SQL, Power BI, Tableau, R Studio, Excel</p>
+  </div>
+</section>
+
+<section class="band dark" id="contact">
+  <div class="contact">
+    <div>
+      <h2>Have data that needs an answer?</h2>
+      <p class="lead">I’m open to internships, collaborations and a friendly chat about data.</p>
+      <ul class="ways">
+        <li><a href="mailto:madushadeshan27301@gmail.com">madushadeshan27301@gmail.com</a></li>
+        <li><a href="tel:+94716980608">071 698 0608</a></li>
+        <li><a href="https://www.linkedin.com/in/madusha-deshan" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/Madusha27301" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+    <form id="form">
+      <label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required>
+      <label for="f-msg">Message</label><textarea id="f-msg" name="msg" rows="6" required></textarea>
+      <button class="btn" type="submit">Write the email</button>
+      <p class="hint" id="f-hint" role="status">This opens your email app with the message filled in.</p>
+    </form>
+  </div>
+  <footer><span>© <span id="year">2027</span> Madusha Deshan</span><a href="#top">Back to top</a></footer>
+</section>
+</main>
+
+<dialog id="box" aria-label="Photo viewer">
+  <img id="box-img" alt="">
+  <button id="box-close" class="icon" type="button" aria-label="Close">✕</button>
+  <div class="ctl"><button id="box-prev" type="button">Previous</button><span id="box-n" aria-live="polite"></span><button id="box-next" type="button">Next</button></div>
+</dialog>
+
+<script src="assets/portrait.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
